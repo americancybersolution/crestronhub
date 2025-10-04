@@ -1,0 +1,1541 @@
+<li class="link-item">
+                            <a href="https://www.crestron.com/training" target="_blank">
+                                <span>Crestron University</span>
+                                <span>→</span>
+                            </a>
+                            <div class="link-desc">CTI-P101, CTI-P201, CTI-P301 courses</div>
+                        </li>
+                        <li class="link-item">
+                            <a href="https://www.crestronlabs.com" target="_blank">
+                                <span>Crestron Labs</span>
+                                <span>→</span>
+                            </a>
+                            <div class="link-desc">Forums, code sharing, community</div>
+                        </li>
+                        <li class="link-item">
+                            <a href="https://www.crestron.com/support" target="_blank">
+                                <span>Support & Downloads</span>
+                                <span>→</span>
+                            </a>
+                            <div class="link-desc">Software, drivers, documentation</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="youtubeTitle">📺 YouTube Channels</div>
+                    <ul class="link-list">
+                        <li class="link-item">
+                            <a href="https://www.youtube.com/@CrestronElectronics" target="_blank">
+                                <span>Crestron Official</span>
+                                <span>→</span>
+                            </a>
+                        </li>
+                        <li class="link-item">
+                            <a href="https://www.youtube.com/results?search_query=crestron+simpl+windows+tutorial" target="_blank">
+                                <span>SIMPL Tutorials</span>
+                                <span>→</span>
+                            </a>
+                        </li>
+                        <li class="link-item">
+                            <a href="https://www.youtube.com/results?search_query=crestron+programming" target="_blank">
+                                <span>Programming Videos</span>
+                                <span>→</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="communityTitle">👥 Community</div>
+                    <ul class="link-list">
+                        <li class="link-item">
+                            <a href="https://www.reddit.com/r/CommercialAV/" target="_blank">
+                                <span>Reddit r/CommercialAV</span>
+                                <span>→</span>
+                            </a>
+                        </li>
+                        <li class="link-item">
+                            <a href="https://www.avixa.org" target="_blank">
+                                <span>AVIXA</span>
+                                <span>→</span>
+                            </a>
+                            <div class="link-desc">CTS certification</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="jobsTitle">💼 Job Search</div>
+                    <ul class="link-list">
+                        <li class="link-item">
+                            <a href="https://www.linkedin.com/jobs/search/?keywords=crestron%20programmer%20remote" target="_blank">
+                                <span>LinkedIn Jobs</span>
+                                <span>→</span>
+                            </a>
+                        </li>
+                        <li class="link-item">
+                            <a href="https://www.upwork.com/freelance-jobs/crestron/" target="_blank">
+                                <span>Upwork</span>
+                                <span>→</span>
+                            </a>
+                        </li>
+                        <li class="link-item">
+                            <a href="https://remote.co/remote-jobs/" target="_blank">
+                                <span>Remote.co</span>
+                                <span>→</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Journal Section -->
+            <div class="section" id="journal">
+                <div class="section-header">
+                    <button class="back-btn" onclick="showSection('home')">←</button>
+                    <h2 class="section-title" id="journalTitle">Daily Journal</h2>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="todayLearningTitle">📚 What I Learned Today</div>
+                    <textarea id="learningNotes" placeholder="Write what you learned..." style="width: 100%; min-height: 100px; background: var(--bg-darker); color: var(--text-primary); border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-family: inherit;"></textarea>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="challengesTitle">😓 Today's Challenges</div>
+                    <textarea id="challengesNotes" placeholder="What was difficult? How did you solve it?" style="width: 100%; min-height: 80px; background: var(--bg-darker); color: var(--text-primary); border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-family: inherit;"></textarea>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="tomorrowTitle">🎯 Tomorrow's Plan</div>
+                    <textarea id="tomorrowNotes" placeholder="What will you learn tomorrow?" style="width: 100%; min-height: 80px; background: var(--bg-darker); color: var(--text-primary); border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-family: inherit;"></textarea>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="ratingTitle">⭐ Rate Today</div>
+                    <div style="display: flex; gap: 10px; justify-content: center; font-size: 2rem;">
+                        <span onclick="rateDay(1)" style="cursor: pointer;" id="star1">☆</span>
+                        <span onclick="rateDay(2)" style="cursor: pointer;" id="star2">☆</span>
+                        <span onclick="rateDay(3)" style="cursor: pointer;" id="star3">☆</span>
+                        <span onclick="rateDay(4)" style="cursor: pointer;" id="star4">☆</span>
+                        <span onclick="rateDay(5)" style="cursor: pointer;" id="star5">☆</span>
+                    </div>
+                </div>
+
+                <button class="btn" onclick="saveJournal()" id="saveJournalBtn">Save Journal</button>
+            </div>
+
+            <!-- Timer Section -->
+            <div class="section" id="timer">
+                <div class="section-header">
+                    <button class="back-btn" onclick="showSection('home')">←</button>
+                    <h2 class="section-title" id="timerTitle">Study Timer</h2>
+                </div>
+
+                <div class="timer-display">
+                    <div id="timerType" style="color: var(--text-muted); margin-bottom: 10px;">Pomodoro Session</div>
+                    <div class="timer-time" id="timerDisplay">25:00</div>
+                    <div class="timer-controls">
+                        <button class="timer-btn" onclick="startTimer()" id="timerStartBtn">Start</button>
+                        <button class="timer-btn pause" onclick="pauseTimer()" id="timerPauseBtn">Pause</button>
+                        <button class="timer-btn pause" onclick="resetTimer()" id="timerResetBtn">Reset</button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="presetTitle">⏱️ Timer Presets</div>
+                    <button class="btn" onclick="setTimer(15)" id="preset15">Self-Hypnosis (15 min)</button>
+                    <button class="btn" onclick="setTimer(25)" id="preset25">Pomodoro (25 min)</button>
+                    <button class="btn" onclick="setTimer(30)" id="preset30">Evening Hypnosis (30 min)</button>
+                    <button class="btn btn-secondary" onclick="setTimer(5)" id="preset5">Short Break (5 min)</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Navigation -->
+        <div class="bottom-nav">
+            <button class="nav-btn active" onclick="showSection('home')" id="navHome">
+                <div class="nav-btn-icon">🏠</div>
+                <div id="navHomeText">Home</div>
+            </button>
+            <button class="nav-btn" onclick="showSection('checklist')" id="navCheck">
+                <div class="nav-btn-icon">✅</div>
+                <div id="navCheckText">Check</div>
+            </button>
+            <button class="nav-btn" onclick="showSection('roadmap')" id="navMap">
+                <div class="nav-btn-icon">🗺️</div>
+                <div id="navMapText">Map</div>
+            </button>
+            <button class="nav-btn" onclick="showSection('resources')" id="navRes">
+                <div class="nav-btn-icon">📚</div>
+                <div id="navResText">Learn</div>
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Language Data
+        const translations = {
+            en: {
+                appTitle: "Crestron Hub",
+                langBtn: "فارسی",
+                dayLabel: "Day of 90",
+                progressLabel: "Complete",
+                nav1: "Daily Checklist",
+                nav2: "Roadmap",
+                nav3: "Self-Hypnosis",
+                nav4: "Resources",
+                nav5: "Daily Journal",
+                nav6: "Timer",
+                dailyAffirmation: "I am becoming a skilled Crestron Programmer!",
+                checklistTitle: "Daily Checklist",
+                morningTitle: "🌅 Morning",
+                morning1: "Self-Hypnosis (15 min)",
+                morning2: "Healthy breakfast",
+                morning3: "Glass of water + vitamins",
+                eveningTitle: "💻 Evening Learning",
+                evening1: "Crestron Learning - Part 1 (25 min)",
+                evening2: "Crestron Practice (25 min)",
+                evening3: "Daily notes",
+                hypnosisTitle: "🧠 Self-Hypnosis",
+                hypnosis1: "Evening session (30 min)",
+                hypnosis2: "Affirmations (5x)",
+                healthTitle: "💪 Health",
+                health1: "8 glasses of water",
+                health2: "10 min walk/exercise",
+                health3: "Sleep on time (7.5+ hours)",
+                saveBtn: "Save Progress",
+                resetBtn: "Reset Today",
+                roadmapTitle: "90-Day Roadmap",
+                hypnosisScriptTitle: "Self-Hypnosis",
+                currentAffirmation: "I am a skilled Crestron Programmer",
+                affirmationsTitle: "💪 Daily Affirmations",
+                aff1: "✓ I am a skilled Crestron Programmer",
+                aff2: "✓ Coding comes naturally to me",
+                aff3: "✓ I get better every day",
+                aff4: "✓ I deserve success and high income",
+                aff5: "✓ Physical work doesn't stop me from my goals",
+                morningSessionTitle: "🌅 Morning Session (15 min)",
+                morningStep1: "1-3 min: Deep breathing (4-7-8 technique)",
+                morningStep2: "3-8 min: Body relaxation from head to toe",
+                morningStep3: "8-13 min: Visualize yourself coding successfully",
+                morningStep4: "13-15 min: Affirmations + gradual return",
+                eveningSessionTitle: "🌙 Evening Session (30 min)",
+                eveningStep1: "0-5 min: Preparation & deep breathing",
+                eveningStep2: "5-12 min: Deep body scan",
+                eveningStep3: "12-20 min: Review today's learning",
+                eveningStep4: "20-25 min: Powerful affirmations",
+                eveningStep5: "25-30 min: Transition to sleep",
+                startHypnosisBtn: "Start Session",
+                resourcesTitle: "Learning Resources",
+                officialTitle: "🎓 Official Crestron",
+                youtubeTitle: "📺 YouTube Channels",
+                communityTitle: "👥 Community",
+                jobsTitle: "💼 Job Search",
+                journalTitle: "Daily Journal",
+                todayLearningTitle: "📚 What I Learned Today",
+                challengesTitle: "😓 Today's Challenges",
+                tomorrowTitle: "🎯 Tomorrow's Plan",
+                ratingTitle: "⭐ Rate Today",
+                saveJournalBtn: "Save Journal",
+                timerTitle: "Study Timer",
+                timerStartBtn: "Start",
+                timerPauseBtn: "Pause",
+                timerResetBtn: "Reset",
+                presetTitle: "⏱️ Timer Presets",
+                preset15: "Self-Hypnosis (15 min)",
+                preset25: "Pomodoro (25 min)",
+                preset30: "Evening Hypnosis (30 min)",
+                preset5: "Short Break (5 min)",
+                navHomeText: "Home",
+                navCheckText: "Check",
+                navMapText: "Map",
+                navResText: "Learn",
+                installTitle: "Install App",
+                installDesc: "Add to home screen for better experience"
+            },
+            fa: {
+                appTitle: "مرکز یادگیری کرسترون",
+                langBtn: "English",
+                dayLabel: "روز از 90",
+                progressLabel: "تکمیل شده",
+                nav1: "چک‌لیست روزانه",
+                nav2: "نقشه راه",
+                nav3: "خودهیپنوتیزم",
+                nav4: "منابع",
+                nav5: "یادداشت روزانه",
+                nav6: "تایمر",
+                dailyAffirmation: "من برنامه‌نویس موفق کرسترون می‌شوم!",
+                checklistTitle: "چک‌لیست روزانه",
+                morningTitle: "🌅 صبح",
+                morning1: "خودهیپنوتیزم (15 دقیقه)",
+                morning2: "صبحانه سالم",
+                morning3: "یک لیوان آب + ویتامین",
+                eveningTitle: "💻 یادگیری شب",
+                evening1: "یادگیری کرسترون - بخش 1 (25 دقیقه)",
+                evening2: "تمرین کرسترون (25 دقیقه)",
+                evening3: "یادداشت روزانه",
+                hypnosisTitle: "🧠 خودهیپنوتیزم",
+                hypnosis1: "جلسه شبانه (30 دقیقه)",
+                hypnosis2: "جملات مثبت (5 بار)",
+                healthTitle: "💪 سلامتی",
+                health1: "8 لیوان آب",
+                health2: "10 دقیقه پیاده‌روی",
+                health3: "خواب به موقع (7.5+ ساعت)",
+                saveBtn: "ذخیره پیشرفت",
+                resetBtn: "ریست امروز",
+                roadmapTitle: "نقشه راه 90 روزه",
+                hypnosisScriptTitle: "خودهیپنوتیزم",
+                currentAffirmation: "من برنامه‌نویس ماهر کرسترون هستم",
+                affirmationsTitle: "💪 جملات مثبت روزانه",
+                aff1: "✓ من برنامه‌نویس ماهر کرسترون هستم",
+                aff2: "✓ کدنویسی برایم طبیعی است",
+                aff3: "✓ هر روز بهتر می‌شوم",
+                aff4: "✓ من شایسته موفقیت و درآمد بالا هستم",
+                aff5: "✓ کار فیزیکی من را از هدفم باز نمی‌دارد",
+                morningSessionTitle: "🌅 جلسه صبحگاهی (15 دقیقه)",
+                morningStep1: "1-3 دقیقه: تنفس عمیق (تکنیک 4-7-8)",
+                morningStep2: "3-8 دقیقه: آرامش بدن از سر تا پا",
+                morningStep3: "8-13 دقیقه: تصویرسازی کدنویسی موفق",
+                morningStep4: "13-15 دقیقه: جملات مثبت + بازگشت آرام",
+                eveningSessionTitle: "🌙 جلسه شبانه (30 دقیقه)",
+                eveningStep1: "0-5 دقیقه: آماده‌سازی و تنفس عمیق",
+                eveningStep2: "5-12 دقیقه: اسکن عمیق بدن",
+                eveningStep3: "12-20 دقیقه: مرور یادگیری امروز",
+                eveningStep4: "20-25 دقیقه: جملات قدرتمند",
+                eveningStep5: "25-30 دقیقه: انتقال به خواب",
+                startHypnosisBtn: "شروع جلسه",
+                resourcesTitle: "منابع یادگیری",
+                officialTitle: "🎓 منابع رسمی کرسترون",
+                youtubeTitle: "📺 کانال‌های یوتیوب",
+                communityTitle: "👥 انجمن‌ها",
+                jobsTitle: "💼 جستجوی شغل",
+                journalTitle: "یادداشت روزانه",
+                todayLearningTitle: "📚 امروز چی یاد گرفتم",
+                challengesTitle: "😓 چالش‌های امروز",
+                tomorrowTitle: "🎯 برنامه فردا",
+                ratingTitle: "⭐ امتیاز امروز",
+                saveJournalBtn: "ذخیره یادداشت",
+                timerTitle: "تایمر مطالعه",
+                timerStartBtn: "شروع",
+                timerPauseBtn: "توقف",
+                timerResetBtn: "ریست",
+                presetTitle: "⏱️ تایمرهای پیش‌فرض",
+                preset15: "خودهیپنوتیزم (15 دقیقه)",
+                preset25: "پومودورو (25 دقیقه)",
+                preset30: "هیپنوتیزم شبانه (30 دقیقه)",
+                preset5: "استراحت کوتاه (5 دقیقه)",
+                navHomeText: "خانه",
+                navCheckText: "چک",
+                navMapText: "نقشه",
+                navResText: "یاد",
+                installTitle: "نصب اپلیکیشن",
+                installDesc: "برای تجربه بهتر به صفحه اصلی اضافه کنید"
+            }
+        };
+
+        // Current Language
+        let currentLang = 'en';
+
+        // Toggle Language
+        function toggleLanguage() {
+            currentLang = currentLang === 'en' ? 'fa' : 'en';
+            document.documentElement.lang = currentLang;
+            document.documentElement.dir = currentLang === 'fa' ? 'rtl' : 'ltr';
+            
+            // Update all text
+            const trans = translations[currentLang];
+            Object.keys(trans).forEach(key => {
+                const el = document.getElementById(key);
+                if (el) el.textContent = trans[key];
+            });
+            
+            localStorage.setItem('language', currentLang);
+        }
+
+        // Show Section
+        function showSection(sectionId) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+            
+            document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active'));
+            const navBtn = document.getElementById('nav' + sectionId.charAt(0).toUpperCase() + sectionId.slice(1));
+            if (navBtn) navBtn.classList.add('active');
+            
+            window.scrollTo(0, 0);
+        }
+
+        // Checklist Functions
+        function updateChecklist() {
+            const checkboxes = document.querySelectorAll('#checklist input[type="checkbox"]');
+            const checked = document.querySelectorAll('#checklist input[type="checkbox"]:checked');
+            const percent = Math.round((checked.length / checkboxes.length) * 100);
+            
+            document.getElementById('checklistProgress').style.width = percent + '%';
+            document.getElementById('checklistProgress').textContent = percent + '%';
+            
+            // Update progress on home
+            document.getElementById('progressPercent').textContent = percent + '%';
+            
+            // Update visual feedback
+            checkboxes.forEach(cb => {
+                const item = cb.closest('.checkbox-item');
+                if (cb.checked) {
+                    item.classList.add('checked');
+                } else {
+                    item.classList.remove('checked');
+                }
+            });
+            
+            saveChecklistToStorage();
+        }
+
+        function saveChecklistToStorage() {
+            const data = {};
+            document.querySelectorAll('#checklist input[type="checkbox"]').forEach(cb => {
+                data[cb.id] = cb.checked;
+            });
+            const today = new Date().toISOString().split('T')[0];
+            localStorage.setItem('checklist_' + today, JSON.stringify(data));
+        }
+
+        function loadChecklist() {
+            const today = new Date().toISOString().split('T')[0];
+            const saved = localStorage.getItem('checklist_' + today);
+            if (saved) {
+                const data = JSON.parse(saved);
+                Object.keys(data).forEach(id => {
+                    const cb = document.getElementById(id);
+                    if (cb) cb.checked = data[id];
+                });
+                updateChecklist();
+            }
+        }
+
+        function saveChecklist() {
+            saveChecklistToStorage();
+            alert(currentLang === 'en' ? '✅ Progress saved!' : '✅ پیشرفت ذخیره شد!');
+        }
+
+        function resetChecklist() {
+            if (confirm(currentLang === 'en' ? 'Reset today\'s checklist?' : 'ریست چک‌لیست امروز؟')) {
+                document.querySelectorAll('#checklist input[type="checkbox"]').forEach(cb => cb.checked = false);
+                updateChecklist();
+            }
+        }
+
+        // Journal Functions
+        function saveJournal() {
+            const data = {
+                learning: document.getElementById('learningNotes').value,
+                challenges: document.getElementById('challengesNotes').value,
+                tomorrow: document.getElementById('tomorrowNotes').value,
+                rating: localStorage.getItem('todayRating') || 0
+            };
+            const today = new Date().toISOString().split('T')[0];
+            localStorage.setItem('journal_' + today, JSON.stringify(data));
+            alert(currentLang === 'en' ? '📔 Journal saved!' : '📔 یادداشت ذخیره شد!');
+        }
+
+        function loadJournal() {
+            const today = new Date().toISOString().split('T')[0];
+            const saved = localStorage.getItem('journal_' + today);
+            if (saved) {
+                const data = JSON.parse(saved);
+                document.getElementById('learningNotes').value = data.learning || '';
+                document.getElementById('challengesNotes').value = data.challenges || '';
+                document.getElementById('tomorrowNotes').value = data.tomorrow || '';
+                if (data.rating) rateDay(data.rating);
+            }
+        }
+
+        function rateDay(rating) {
+            for (let i = 1; i <= 5; i++) {
+                document.getElementById('star' + i).textContent = i <= rating ? '★' : '☆';
+                document.getElementById('star' + i).style.color = i <= rating ? '#f97316' : '#9ca3af';
+            }
+            localStorage.setItem('todayRating', rating);
+        }
+
+        // Timer Functions
+        let timerInterval = null;
+        let timerSeconds = 25 * 60;
+        let timerRunning = false;
+
+        function setTimer(minutes) {
+            timerSeconds = minutes * 60;
+            updateTimerDisplay();
+            if (timerRunning) {
+                clearInterval(timerInterval);
+                timerRunning = false;
+            }
+        }
+
+        function updateTimerDisplay() {
+            const mins = Math.floor(timerSeconds / 60);
+            const secs = timerSeconds % 60;
+            document.getElementById('timerDisplay').textContent = 
+                `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+        }
+
+        function startTimer() {
+            if (!timerRunning) {
+                timerRunning = true;
+                timerInterval = setInterval(() => {
+                    if (timerSeconds > 0) {
+                        timerSeconds--;
+                        updateTimerDisplay();
+                    } else {
+                        clearInterval(timerInterval);
+                        timerRunning = false;
+                        playNotificationSound();
+                        alert(currentLang === 'en' ? '⏰ Time\'s up!' : '⏰ زمان تمام شد!');
+                    }
+                }, 1000);
+            }
+        }
+
+        function pauseTimer() {
+            if (timerRunning) {
+                clearInterval(timerInterval);
+                timerRunning = false;
+            }
+        }
+
+        function resetTimer() {
+            clearInterval(timerInterval);
+            timerRunning = false;
+            timerSeconds = 25 * 60;
+            updateTimerDisplay();
+        }
+
+        function startHypnosisTimer() {
+            showSection('timer');
+            setTimer(15);
+            startTimer();
+        }
+
+        function playNotificationSound() {
+            // Simple beep using Web Audio API
+            try {
+                const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+                const oscillator = audioContext.createOscillator();
+                const gainNode = audioContext.createGain();
+                
+                oscillator.connect(gainNode);
+                gainNode.connect(audioContext.destination);
+                
+                oscillator.frequency.value = 800;
+                oscillator.type = 'sine';
+                
+                gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
+                gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.5);
+                
+                oscillator.start(audioContext.currentTime);
+                oscillator.stop(audioContext.currentTime + 0.5);
+            } catch (e) {
+                console.log('Audio not supported');
+            }
+        }
+
+        // Day Count
+        function updateDayCount() {
+            const startDate = new Date(localStorage.getItem('startDate') || new Date());
+            const today = new Date();
+            const diffTime = Math.abs(today - startDate);
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+            document.getElementById('dayCount').textContent = Math.min(diffDays, 90);
+        }
+
+        // Notification Permission
+        function requestNotificationPermission() {
+            if ('Notification' in window && Notification.permission === 'default') {
+                Notification.requestPermission();
+            }
+        }
+
+        // Daily Notification (8 AM)
+        function scheduleDailyNotification() {
+            if ('Notification' in window && Notification.permission === 'granted') {
+                const now = new Date();
+                const target = new Date();
+                target.setHours(8, 0, 0, 0);
+                
+                if (now > target) {
+                    target.setDate(target.getDate() + 1);
+                }
+                
+                const timeUntil = target - now;
+                
+                setTimeout(() => {
+                    new Notification('Crestron Learning Hub', {
+                        body: currentLang === 'en' ? 
+                            '🌅 Good morning! Start your Self-Hypnosis session!' :
+                            '🌅 صبح بخیر! جلسه خودهیپنوتیزم رو شروع کن!',
+                        icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iIzIyYzU1ZSIvPjx0ZXh0IHg9IjY0IiB5PSI2NCIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSI0OCIgZm9udC13ZWlnaHQ9ImJvbGQiPkNQPC90ZXh0Pjwvc3ZnPg=='
+                    });
+                    scheduleDailyNotification(); // Schedule next day
+                }, timeUntil);
+            }
+        }
+
+        // PWA Install
+        let deferredPrompt;
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            document.getElementById('installPrompt').classList.add('show');
+        });
+
+        document.getElementById('installBtn').addEventListener('click', async () => {
+            if (deferredPrompt) {
+                deferredPrompt.prompt();
+                const { outcome } = await deferredPrompt.userChoice;
+                if (outcome === 'accepted') {
+                    document.getElementById('installPrompt').classList.remove('show');
+                }
+                deferredPrompt = null;
+            }
+        });
+
+        // Random Affirmation
+        function updateRandomAffirmation() {
+            const affirmations = {
+                en: [
+                    "I am becoming a skilled Crestron Programmer!",
+                    "Every day I get better at coding!",
+                    "Remote work is in my future!",
+                    "I deserve success and high income!",
+                    "Physical work won't stop me!",
+                    "Coding comes naturally to me!",
+                    "I am transforming my life!"
+                ],
+                fa: [
+                    "من برنامه‌نویس موفق کرسترون می‌شوم!",
+                    "هر روز در کدنویسی بهتر می‌شوم!",
+                    "کار از راه دور در آینده من است!",
+                    "من شایسته موفقیت و درآمد بالا هستم!",
+                    "کار فیزیکی مرا متوقف نمی‌کند!",
+                    "کدنویسی برایم طبیعی است!",
+                    "من زندگیم را متحول می‌کنم!"
+                ]
+            };
+            
+            const list = affirmations[currentLang];
+            const random = list[Math.floor(Math.random() * list.length)];
+            document.getElementById('dailyAffirmation').textContent = random;
+        }
+
+        // Service Worker Registration
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('data:application/javascript;base64,c2VsZi5hZGRFdmVudExpc3RlbmVyKCdpbnN0YWxsJywgZnVuY3Rpb24oZXZlbnQpIHsKICBldmVudC53YWl0VW50aWwoCiAgICBjYWNoZXMub3BlbigndjEnKS50aGVuKGZ1bmN0aW9uKGNhY2hlKSB7CiAgICAgIHJldHVybiBjYWNoZS5hZGRBbGwoW10pOwogICAgfSkKICApOwp9KTs=')
+                .catch(err => console.log('SW registration failed'));
+        }
+
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', function() {
+            // Load saved language
+            const savedLang = localStorage.getItem('language');
+            if (savedLang && savedLang !== currentLang) {
+                toggleLanguage();
+            }
+            
+            // Initialize start date
+            if (!localStorage.getItem('startDate')) {
+                localStorage.setItem('startDate', new Date().toISOString());
+            }
+            
+            // Load data
+            loadChecklist();
+            loadJournal();
+            updateDayCount();
+            updateRandomAffirmation();
+            
+            // Request notification permission
+            requestNotificationPermission();
+            
+            // Schedule daily notification
+            scheduleDailyNotification();
+            
+            // Update affirmation every 30 seconds
+            setInterval(updateRandomAffirmation, 30000);
+        });
+
+        // Prevent zoom on double tap (iOS)
+        let lastTouchEnd = 0;
+        document.addEventListener('touchend', function(event) {
+            const now = Date.now();
+            if (now - lastTouchEnd <= 300) {
+                event.preventDefault();
+            }
+            lastTouchEnd = now;
+        }, false);
+
+        // Handle offline/online
+        window.addEventListener('online', () => {
+            console.log('Back online');
+        });
+
+        window.addEventListener('offline', () => {
+            console.log('App works offline!');
+        });
+
+        // Keyboard shortcuts (for desktop testing)
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey || e.metaKey) {
+                switch(e.key) {
+                    case '1': showSection('home'); e.preventDefault(); break;
+                    case '2': showSection('checklist'); e.preventDefault(); break;
+                    case '3': showSection('roadmap'); e.preventDefault(); break;
+                    case 'l': toggleLanguage(); e.preventDefault(); break;
+                }
+            }
+        });
+
+        // Auto-save journal every 30 seconds
+        setInterval(() => {
+            const learning = document.getElementById('learningNotes').value;
+            const challenges = document.getElementById('challengesNotes').value;
+            const tomorrow = document.getElementById('tomorrowNotes').value;
+            
+            if (learning || challenges || tomorrow) {
+                const data = {
+                    learning: learning,
+                    challenges: challenges,
+                    tomorrow: tomorrow,
+                    rating: localStorage.getItem('todayRating') || 0,
+                    autoSaved: true
+                };
+                const today = new Date().toISOString().split('T')[0];
+                localStorage.setItem('journal_' + today, JSON.stringify(data));
+            }
+        }, 30000);
+
+        // Motivational notification (random during the day)
+        function sendMotivationalNotification() {
+            if ('Notification' in window && Notification.permission === 'granted') {
+                const messages = {
+                    en: [
+                        "💪 Keep going! You're doing great!",
+                        "🚀 Every line of code brings you closer!",
+                        "⭐ Remember why you started!",
+                        "🎯 Stay focused on your goal!",
+                        "💡 You're building your future!"
+                    ],
+                    fa: [
+                        "💪 ادامه بده! داری عالی پیش میری!",
+                        "🚀 هر خط کد تو رو نزدیک‌تر می‌کنه!",
+                        "⭐ یادت باشه چرا شروع کردی!",
+                        "🎯 روی هدفت متمرکز بمون!",
+                        "💡 تو داری آینده‌ت رو می‌سازی!"
+                    ]
+                };
+                
+                const list = messages[currentLang];
+                const random = list[Math.floor(Math.random() * list.length)];
+                
+                new Notification('Crestron Learning Hub', {
+                    body: random,
+                    icon: 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTI4Ij48cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgZmlsbD0iIzIyYzU1ZSIvPjx0ZXh0IHg9IjY0IiB5PSI2NCIgZmlsbD0iI2ZmZiIgZm9udC1zaXplPSI0OCIgZm9udC13ZWlnaHQ9ImJvbGQiPkNQPC90ZXh0Pjwvc3ZnPg=='
+                });
+            }
+        }
+
+        // Send motivational notification twice a day (2 PM and 8 PM)
+        function scheduleMotivationalNotifications() {
+            const now = new Date();
+            
+            // 2 PM notification
+            const afternoon = new Date();
+            afternoon.setHours(14, 0, 0, 0);
+            if (now < afternoon) {
+                setTimeout(sendMotivationalNotification, afternoon - now);
+            }
+            
+            // 8 PM notification
+            const evening = new Date();
+            evening.setHours(20, 0, 0, 0);
+            if (now < evening) {
+                setTimeout(sendMotivationalNotification, evening - now);
+            }
+        }
+
+        // Initialize motivational notifications
+        scheduleMotivationalNotifications();
+
+        console.log('🚀 Crestron Learning Hub - Ready!');
+        console.log('💪 You got this! Start your journey to become a Crestron Programmer!');
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#22c55e">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="description" content="Your journey to become a Crestron Programmer">
+    <title>Crestron Learning Hub</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="data:application/json;base64,eyJuYW1lIjoiQ3Jlc3Ryb24gTGVhcm5pbmcgSHViIiwic2hvcnRfbmFtZSI6IkNyZXN0cm9uIEh1YiIsInN0YXJ0X3VybCI6Ii8iLCJkaXNwbGF5Ijoic3RhbmRhbG9uZSIsImJhY2tncm91bmRfY29sb3IiOiIjMGEwYTBhIiwidGhlbWVfY29sb3IiOiIjMjJjNTVlIiwiaWNvbnMiOlt7InNyYyI6ImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRiV3h1Y3owaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIZHBaSFJvUFNJeE1qZ2lJR2hsYVdkb2REMGlNVEk0SWo0OGNtVmpkQ0IzYVdSMGFEMGlNVEk0SWlCb1pXbG5hSFE5SWpFeU9DSWdabWxzYkQwaUl6SXlZelUxWlNJdlBqeDBaWGgwSUhnOUlqWTBJaUI1UFNJMk5DSWdabWxzYkQwaUkyWm1aaUlnWm05dWRDMXphWHBsUFNJME9DSWdabTl1ZEMxM1pXbG5hSFE5SW1KdmJHUWlQa05RUEM5MFpYaDBQand2YzNablBnPT0iLCJzaXplcyI6IjEyOHgxMjgiLCJ0eXBlIjoiaW1hZ2Uvc3ZnK3htbCJ9XX0=">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        :root {
+            --primary: #22c55e;
+            --primary-dark: #16a34a;
+            --secondary: #f97316;
+            --secondary-dark: #ea580c;
+            --bg-dark: #0a0a0a;
+            --bg-darker: #000000;
+            --bg-light: #1a1a1a;
+            --text-primary: #ffffff;
+            --text-secondary: #d1d5db;
+            --text-muted: #9ca3af;
+            --border: rgba(34, 197, 94, 0.3);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* App Container */
+        .app {
+            max-width: 100vw;
+            min-height: 100vh;
+            padding-bottom: 80px;
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--bg-darker);
+            border-bottom: 2px solid var(--primary);
+            padding: 15px 20px;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        .logo-text {
+            font-size: 1.1rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .lang-switch {
+            background: rgba(34, 197, 94, 0.1);
+            border: 1px solid var(--primary);
+            color: var(--primary);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        /* Content */
+        .content {
+            margin-top: 70px;
+            padding: 20px;
+        }
+
+        /* Navigation Grid */
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .nav-card {
+            background: linear-gradient(135deg, var(--bg-light), var(--bg-dark));
+            border: 2px solid var(--border);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .nav-card:active {
+            transform: scale(0.95);
+        }
+
+        .nav-card:hover {
+            border-color: var(--primary);
+            box-shadow: 0 10px 30px rgba(34, 197, 94, 0.2);
+        }
+
+        .nav-icon {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .nav-title {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        /* Section */
+        .section {
+            display: none;
+            animation: fadeIn 0.3s;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        .back-btn {
+            background: var(--primary);
+            border: none;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 1.3rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Cards */
+        .card {
+            background: var(--bg-light);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        .card-title {
+            color: var(--primary);
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .card-content {
+            color: var(--text-secondary);
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        /* Checkbox Items */
+        .checkbox-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 12px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+            margin: 8px 0;
+        }
+
+        .checkbox-item input {
+            width: 20px;
+            height: 20px;
+            margin-left: 12px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .checkbox-item label {
+            cursor: pointer;
+            flex: 1;
+            line-height: 1.5;
+        }
+
+        .checkbox-item.checked {
+            background: rgba(34, 197, 94, 0.1);
+            border-right: 3px solid var(--primary);
+        }
+
+        .checkbox-item.checked label {
+            text-decoration: line-through;
+            opacity: 0.6;
+        }
+
+        /* Progress Bar */
+        .progress-container {
+            background: var(--bg-darker);
+            height: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 15px 0;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--primary), var(--primary-dark));
+            transition: width 0.5s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        /* Stats */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin: 20px 0;
+        }
+
+        .stat-card {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .stat-card:nth-child(even) {
+            background: linear-gradient(135deg, var(--secondary), var(--secondary-dark));
+        }
+
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            opacity: 0.9;
+            margin-top: 5px;
+        }
+
+        /* Links */
+        .link-list {
+            list-style: none;
+        }
+
+        .link-item {
+            background: rgba(34, 197, 94, 0.05);
+            border-right: 3px solid var(--primary);
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+
+        .link-item a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .link-desc {
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            margin-top: 5px;
+        }
+
+        /* Buttons */
+        .btn {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            margin: 10px 0;
+            font-size: 1rem;
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, var(--secondary), var(--secondary-dark));
+        }
+
+        /* Bottom Navigation */
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--bg-darker);
+            border-top: 2px solid var(--primary);
+            display: flex;
+            justify-content: space-around;
+            padding: 10px 0;
+            z-index: 100;
+        }
+
+        .nav-btn {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+            font-size: 0.75rem;
+            padding: 5px 15px;
+        }
+
+        .nav-btn.active {
+            color: var(--primary);
+        }
+
+        .nav-btn-icon {
+            font-size: 1.5rem;
+        }
+
+        /* Timer */
+        .timer-display {
+            background: var(--bg-light);
+            border: 2px solid var(--primary);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .timer-time {
+            font-size: 3rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 20px 0;
+        }
+
+        .timer-controls {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .timer-btn {
+            background: var(--primary);
+            border: none;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .timer-btn.pause {
+            background: var(--secondary);
+        }
+
+        /* Affirmations */
+        .affirmation-box {
+            background: linear-gradient(135deg, rgba(34, 197, 94, 0.1), rgba(249, 115, 22, 0.1));
+            border: 2px solid var(--primary);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 15px 0;
+            text-align: center;
+        }
+
+        .affirmation-text {
+            font-size: 1.3rem;
+            font-weight: 600;
+            line-height: 1.6;
+            color: var(--text-primary);
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-darker);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 4px;
+        }
+
+        /* Install Prompt */
+        .install-prompt {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px;
+            display: none;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .install-prompt.show {
+            display: flex;
+        }
+
+        .install-text {
+            flex: 1;
+        }
+
+        .install-btn {
+            background: white;
+            color: var(--primary);
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* Loading */
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-muted);
+        }
+
+        .spinner {
+            border: 3px solid var(--bg-light);
+            border-top: 3px solid var(--primary);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="app">
+        <!-- Install Prompt -->
+        <div class="install-prompt" id="installPrompt">
+            <div class="install-text">
+                <div style="font-weight: 600; margin-bottom: 5px;" id="installTitle">Install App</div>
+                <div style="font-size: 0.85rem; opacity: 0.9;" id="installDesc">Add to home screen for better experience</div>
+            </div>
+            <button class="install-btn" id="installBtn">Install</button>
+        </div>
+
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">
+                <div class="logo-icon">CP</div>
+                <div class="logo-text" id="appTitle">Crestron Hub</div>
+            </div>
+            <button class="lang-switch" onclick="toggleLanguage()" id="langBtn">فارسی</button>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <!-- Home Section -->
+            <div class="section active" id="home">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" id="dayCount">1</div>
+                        <div class="stat-label" id="dayLabel">Day of 90</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="progressPercent">0%</div>
+                        <div class="stat-label" id="progressLabel">Complete</div>
+                    </div>
+                </div>
+
+                <div class="nav-grid">
+                    <div class="nav-card" onclick="showSection('checklist')">
+                        <div class="nav-icon">✅</div>
+                        <div class="nav-title" id="nav1">Daily Checklist</div>
+                    </div>
+                    <div class="nav-card" onclick="showSection('roadmap')">
+                        <div class="nav-icon">🗺️</div>
+                        <div class="nav-title" id="nav2">Roadmap</div>
+                    </div>
+                    <div class="nav-card" onclick="showSection('hypnosis')">
+                        <div class="nav-icon">🧠</div>
+                        <div class="nav-title" id="nav3">Self-Hypnosis</div>
+                    </div>
+                    <div class="nav-card" onclick="showSection('resources')">
+                        <div class="nav-icon">📚</div>
+                        <div class="nav-title" id="nav4">Resources</div>
+                    </div>
+                    <div class="nav-card" onclick="showSection('journal')">
+                        <div class="nav-icon">📔</div>
+                        <div class="nav-title" id="nav5">Daily Journal</div>
+                    </div>
+                    <div class="nav-card" onclick="showSection('timer')">
+                        <div class="nav-icon">⏱️</div>
+                        <div class="nav-title" id="nav6">Timer</div>
+                    </div>
+                </div>
+
+                <div class="affirmation-box">
+                    <div class="affirmation-text" id="dailyAffirmation">
+                        "I am becoming a skilled Crestron Programmer!"
+                    </div>
+                </div>
+            </div>
+
+            <!-- Checklist Section -->
+            <div class="section" id="checklist">
+                <div class="section-header">
+                    <button class="back-btn" onclick="showSection('home')">←</button>
+                    <h2 class="section-title" id="checklistTitle">Daily Checklist</h2>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress-bar" id="checklistProgress">0%</div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="morningTitle">🌅 Morning</div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="m1" onchange="updateChecklist()">
+                        <label for="m1" id="morning1">Self-Hypnosis (15 min)</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="m2" onchange="updateChecklist()">
+                        <label for="m2" id="morning2">Healthy breakfast</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="m3" onchange="updateChecklist()">
+                        <label for="m3" id="morning3">Glass of water + vitamins</label>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="eveningTitle">💻 Evening Learning</div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="e1" onchange="updateChecklist()">
+                        <label for="e1" id="evening1">Crestron Learning - Part 1 (25 min)</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="e2" onchange="updateChecklist()">
+                        <label for="e2" id="evening2">Crestron Practice (25 min)</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="e3" onchange="updateChecklist()">
+                        <label for="e3" id="evening3">Daily notes</label>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="hypnosisTitle">🧠 Self-Hypnosis</div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="h1" onchange="updateChecklist()">
+                        <label for="h1" id="hypnosis1">Evening session (30 min)</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="h2" onchange="updateChecklist()">
+                        <label for="h2" id="hypnosis2">Affirmations (5x)</label>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="healthTitle">💪 Health</div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="he1" onchange="updateChecklist()">
+                        <label for="he1" id="health1">8 glasses of water</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="he2" onchange="updateChecklist()">
+                        <label for="he2" id="health2">10 min walk/exercise</label>
+                    </div>
+                    <div class="checkbox-item">
+                        <input type="checkbox" id="he3" onchange="updateChecklist()">
+                        <label for="he3" id="health3">Sleep on time (7.5+ hours)</label>
+                    </div>
+                </div>
+
+                <button class="btn" onclick="saveChecklist()" id="saveBtn">Save Progress</button>
+                <button class="btn btn-secondary" onclick="resetChecklist()" id="resetBtn">Reset Today</button>
+            </div>
+
+            <!-- Roadmap Section -->
+            <div class="section" id="roadmap">
+                <div class="section-header">
+                    <button class="back-btn" onclick="showSection('home')">←</button>
+                    <h2 class="section-title" id="roadmapTitle">90-Day Roadmap</h2>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">🚀 Phase 1: Foundation (Days 1-30)</div>
+                    <div class="card-content">
+                        <strong>Goal:</strong> Master SIMPL Windows basics<br><br>
+                        <ul style="padding-right: 20px;">
+                            <li>Review CTI-P101</li>
+                            <li>Complete CTI-P201</li>
+                            <li>4 practical projects</li>
+                            <li>Daily Self-Hypnosis habit</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">⚡ Phase 2: Advancement (Days 31-60)</div>
+                    <div class="card-content">
+                        <strong>Goal:</strong> Program real systems<br><br>
+                        <ul style="padding-right: 20px;">
+                            <li>SIMPL+ Programming</li>
+                            <li>VTPro-e UI Design</li>
+                            <li>Conference Room system</li>
+                            <li>8-10 portfolio projects</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">🎓 Phase 3: Mastery (Days 61-90)</div>
+                    <div class="card-content">
+                        <strong>Goal:</strong> Ready for Remote work<br><br>
+                        <ul style="padding-right: 20px;">
+                            <li>SIMPL# (C# for Crestron)</li>
+                            <li>Complex multi-room systems</li>
+                            <li>12-15 professional projects</li>
+                            <li>CTS Certified</li>
+                            <li>Portfolio ready</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title">💼 Month 4-6: Job Search</div>
+                    <div class="card-content">
+                        <ul style="padding-right: 20px;">
+                            <li>Optimize LinkedIn profile</li>
+                            <li>Create Portfolio Website</li>
+                            <li>Upload projects to GitHub</li>
+                            <li>Apply for Remote jobs</li>
+                            <li>Start Freelance projects</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Self-Hypnosis Section -->
+            <div class="section" id="hypnosis">
+                <div class="section-header">
+                    <button class="back-btn" onclick="showSection('home')">←</button>
+                    <h2 class="section-title" id="hypnosisScriptTitle">Self-Hypnosis</h2>
+                </div>
+
+                <div class="affirmation-box">
+                    <div class="affirmation-text" id="currentAffirmation">
+                        "I am a skilled Crestron Programmer"
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="affirmationsTitle">💪 Daily Affirmations</div>
+                    <div class="card-content">
+                        <p id="aff1">✓ I am a skilled Crestron Programmer</p>
+                        <p id="aff2">✓ Coding comes naturally to me</p>
+                        <p id="aff3">✓ I get better every day</p>
+                        <p id="aff4">✓ I deserve success and high income</p>
+                        <p id="aff5">✓ Physical work doesn't stop me from my goals</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="morningSessionTitle">🌅 Morning Session (15 min)</div>
+                    <div class="card-content">
+                        <p id="morningStep1"><strong>1-3 min:</strong> Deep breathing (4-7-8 technique)</p>
+                        <p id="morningStep2"><strong>3-8 min:</strong> Body relaxation from head to toe</p>
+                        <p id="morningStep3"><strong>8-13 min:</strong> Visualize yourself coding successfully</p>
+                        <p id="morningStep4"><strong>13-15 min:</strong> Affirmations + gradual return</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="eveningSessionTitle">🌙 Evening Session (30 min)</div>
+                    <div class="card-content">
+                        <p id="eveningStep1"><strong>0-5 min:</strong> Preparation & deep breathing</p>
+                        <p id="eveningStep2"><strong>5-12 min:</strong> Deep body scan</p>
+                        <p id="eveningStep3"><strong>12-20 min:</strong> Review today's learning</p>
+                        <p id="eveningStep4"><strong>20-25 min:</strong> Powerful affirmations</p>
+                        <p id="eveningStep5"><strong>25-30 min:</strong> Transition to sleep</p>
+                    </div>
+                </div>
+
+                <button class="btn" onclick="startHypnosisTimer()" id="startHypnosisBtn">Start Session</button>
+            </div>
+
+            <!-- Resources Section -->
+            <div class="section" id="resources">
+                <div class="section-header">
+                    <button class="back-btn" onclick="showSection('home')">←</button>
+                    <h2 class="section-title" id="resourcesTitle">Learning Resources</h2>
+                </div>
+
+                <div class="card">
+                    <div class="card-title" id="officialTitle">🎓 Official Crestron</div>
+                    <ul class="link-list">
+                        <li class="link-item">
+                            <a href="https://www.
